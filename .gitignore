@@ -1,0 +1,20 @@
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Database dumps & local Postgres data
+*.sql.gz
+*.dump
+*.backup
+pgdata/
+
+# Real/sensitive exports
+data/*_real*.csv
+data/*_raw*.csv
+
+# OS & editor clutter
+.DS_Store
+Thumbs.db
+.dbeaver/.metadata/
